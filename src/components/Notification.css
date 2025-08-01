@@ -1,0 +1,121 @@
+/* Modern Notification Component */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  min-width: 300px;
+  max-width: 500px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  transform: translateX(100%);
+  opacity: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.notification--visible {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.notification__content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.notification__icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.notification__message {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.notification__close {
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 4px;
+  margin-left: 8px;
+  border-radius: 4px;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.notification__close:hover {
+  opacity: 1;
+}
+
+/* Notification Types */
+.notification--success {
+  background: #d4edda;
+  color: #155724;
+  border-left: 4px solid #28a745;
+}
+
+.notification--error {
+  background: #f8d7da;
+  color: #721c24;
+  border-left: 4px solid #dc3545;
+}
+
+.notification--warning {
+  background: #fff3cd;
+  color: #856404;
+  border-left: 4px solid #ffc107;
+}
+
+.notification--info {
+  background: #cce7ff;
+  color: #004085;
+  border-left: 4px solid #007bff;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .notification--success {
+    background: #1e3a2e;
+    color: #75d995;
+    border-left-color: #28a745;
+  }
+
+  .notification--error {
+    background: #3a1e1e;
+    color: #f5a3a3;
+    border-left-color: #dc3545;
+  }
+
+  .notification--warning {
+    background: #3a3a1e;
+    color: #f5d995;
+    border-left-color: #ffc107;
+  }
+
+  .notification--info {
+    background: #1e2a3a;
+    color: #95d5f5;
+    border-left-color: #007bff;
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .notification {
+    right: 10px;
+    left: 10px;
+    min-width: auto;
+    max-width: none;
+  }
+}

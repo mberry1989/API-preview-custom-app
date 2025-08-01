@@ -1,0 +1,140 @@
+/* Clean JSON Viewer Component Styles */
+.json-container {
+  position: relative;
+}
+
+.json-toggle {
+  cursor: pointer;
+  user-select: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.json-toggle:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  border-radius: 2px;
+}
+
+.json-arrow {
+  display: inline-block;
+  width: 12px;
+  font-size: 10px;
+  color: #6a737d;
+  margin-right: 4px;
+  transition: transform 0.1s ease;
+}
+
+.json-content {
+  margin-left: 16px;
+  padding-left: 8px;
+  border-left: 1px solid #e1e4e8;
+}
+
+.json-line {
+  margin: 2px 0;
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.json-key {
+  color: #005cc5;
+  font-weight: 600;
+}
+
+.json-string {
+  color: #032f62;
+}
+
+.json-number {
+  color: #005cc5;
+}
+
+.json-boolean {
+  color: #d73a49;
+  font-weight: 600;
+}
+
+.json-null {
+  color: #6a737d;
+  font-style: italic;
+}
+
+.json-undefined {
+  color: #6a737d;
+  font-style: italic;
+}
+
+.json-punctuation {
+  color: #24292e;
+  font-weight: 500;
+}
+
+.json-preview {
+  color: #6a737d;
+  font-style: italic;
+  font-size: 0.9em;
+}
+
+.json-unknown {
+  color: #6a737d;
+  font-style: italic;
+}
+
+.json-max-depth {
+  color: #6a737d;
+  font-style: italic;
+  opacity: 0.7;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .json-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+
+  .json-arrow {
+    color: #8b949e;
+  }
+
+  .json-content {
+    border-left-color: #30363d;
+  }
+
+  .json-key {
+    color: #79c0ff;
+  }
+
+  .json-string {
+    color: #a5d6ff;
+  }
+
+  .json-number {
+    color: #79c0ff;
+  }
+
+  .json-boolean {
+    color: #ffa657;
+  }
+
+  .json-null,
+  .json-undefined {
+    color: #8b949e;
+  }
+
+  .json-punctuation {
+    color: #f6f8fa;
+  }
+
+  .json-preview {
+    color: #8b949e;
+  }
+
+  .json-unknown {
+    color: #8b949e;
+  }
+
+  .json-max-depth {
+    color: #8b949e;
+  }
+}
